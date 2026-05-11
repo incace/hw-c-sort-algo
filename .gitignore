@@ -1,0 +1,12 @@
+build/
+.cache/
+*.bin
+!tmp/.gitkeep
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.o
+*.a
+tape_sort
+tape_tests
